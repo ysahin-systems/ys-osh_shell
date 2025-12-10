@@ -1,0 +1,9 @@
+
+ys_osh
+*.o
+*.out
+*~
+*.swp
+*.log
+
+
